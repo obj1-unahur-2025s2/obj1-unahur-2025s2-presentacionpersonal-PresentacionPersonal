@@ -4,10 +4,11 @@
 ## Presentación Personal
 
 ### Datos Personales
-- Mi nombre es:
-- Vivo en
+- Mi nombre es: Romero Matías Alejandro
+- Vivo en W. Morris, Hurlingham.
 
 
 ### Otra Información
 - Este es mi primer contacto con github
-- Tengo un gato que se llama Timoteol
+- Hace un año me mudé y actualmente vivo solo con mi gato, Mongo, y mi pareja.
+- Soy Técnico Electrónico egresado de la Escuela Técnica n2 de Hurlingham y actualmente trabajo en capital gracias a ello! 
